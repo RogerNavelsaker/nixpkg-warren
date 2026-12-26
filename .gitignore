@@ -1,5 +1,6 @@
 node_modules/
 result
 .DS_Store
-.devenv/
+.den/.cache
+.den/.gc-root
 .direnv/
