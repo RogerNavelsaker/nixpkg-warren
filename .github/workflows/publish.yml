@@ -71,7 +71,6 @@ jobs:
             npm --version
             bun --version
             pi --version
-            sp version --json
             python3 -m venv /tmp/warren-agent-venv
             /tmp/warren-agent-venv/bin/python -m pip --version
             rm -rf /tmp/warren-agent-venv
