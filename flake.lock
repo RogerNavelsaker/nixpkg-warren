@@ -160,33 +160,9 @@
         "nixpkgs": "nixpkgs",
         "pi-coding-agent": "pi-coding-agent",
         "plot": "plot",
-        "sapling": "sapling",
         "seeds": "seeds",
         "terrarium": "terrarium",
         "trellis": "trellis"
-      }
-    },
-    "sapling": {
-      "inputs": {
-        "bun2nix": [
-          "bun2nix"
-        ],
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1791629312,
-        "narHash": "sha256-Bgr83RnMw9yOO1We2OL1qG1AZhsQ40gZiK67KQ7Aupo=",
-        "owner": "RogerNavelsaker",
-        "repo": "nixpkg-sapling",
-        "rev": "fb73667ddfb40b27964ee047d6e9d0ec165796cb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "RogerNavelsaker",
-        "repo": "nixpkg-sapling",
-        "type": "github"
       }
     },
     "seeds": {

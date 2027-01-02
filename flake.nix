@@ -41,10 +41,6 @@
     plot.inputs.nixpkgs.follows = "nixpkgs";
     plot.inputs.bun2nix.follows = "bun2nix";
 
-    sapling.url = "github:RogerNavelsaker/nixpkg-sapling";
-    sapling.inputs.nixpkgs.follows = "nixpkgs";
-    sapling.inputs.bun2nix.follows = "bun2nix";
-
     terrarium.url = "github:RogerNavelsaker/nixpkg-terrarium";
     terrarium.inputs.nixpkgs.follows = "nixpkgs";
     terrarium.inputs.bun2nix.follows = "bun2nix";
@@ -63,7 +59,6 @@
     mulch,
     canopy,
     plot,
-    sapling,
     terrarium,
     trellis,
     ...
@@ -88,7 +83,6 @@
           seedsCli = seeds.packages.${pkgs.system}.default.sd;
           canopyCli = canopy.packages.${pkgs.system}.default;
           plotCli = plot.packages.${pkgs.system}.default;
-          saplingCli = sapling.packages.${pkgs.system}.default;
           warrenPackages = pkgs.callPackage ./nix/package.nix {
             sd = seedsCli;
           };
@@ -106,8 +100,6 @@
             canopyAliasPackage = canopy.packages.${pkgs.system}.default.cn;
             plotPackage = plotCli;
             plotAliasPackage = plot.packages.${pkgs.system}.default.pt;
-            saplingPackage = saplingCli;
-            saplingAliasPackage = sapling.packages.${pkgs.system}.default.sp;
             terrariumPackage = terrarium.packages.${pkgs.system}.default.tr;
             trellisPackage = trellis.packages.${pkgs.system}.default.tl;
           };
