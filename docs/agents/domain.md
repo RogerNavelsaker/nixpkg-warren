@@ -28,7 +28,7 @@ Single-context repo paired with Mulch and Seeds:
 
 - **`GLOSSARY.md`**: pure domain concepts and vocabulary only (zero implementation details).
 - **`docs/adr/`**: hard-to-reverse, surprising-without-context architectural trade-offs (per `/domain-modeling`).
-- **Mulch (`mulch record <domain> --type ...`)**: operational conventions (`convention`), implementation patterns (`pattern`), tactical or day-to-day technical decisions (`decision`), failure modes (`failure`), and references/guides (`reference`, `guide`), linked with `--evidence-seeds <id>` or `--evidence-commit <sha>` when applicable.
+- **Mulch (`mulch record <domain> --type <type>`)**: operational conventions (`convention`, positional text), implementation patterns (`pattern`), tactical or day-to-day technical decisions (`decision`, `--title` and `--rationale`), failure modes (`failure`, `--description` and `--resolution`), and references/guides (`reference`, `guide`, `--name` and `--description`), linked with `--evidence-seeds <id>` or `--evidence-commit <sha>` when applicable.
 
 ## Use the glossary's vocabulary
 
