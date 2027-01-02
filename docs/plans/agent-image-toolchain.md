@@ -1,7 +1,7 @@
 # Warren Agent Image Toolchain
 
 ## Goal
-Build a reproducible Warren agent image with Python/pip/venv/uv, Node/npm/Bun, the Seeds/Mulch/Canopy/Sapling/Plot/Pi CLIs, and the requested shell utilities.
+Build a reproducible Warren agent image with Python/pip/venv/uv, Node/npm/Bun, the Seeds/Mulch/Canopy/Plot/Pi CLIs; Sapling (`sapling`, `sp`) is omitted because `RogerNavelsaker/nixpkg-sapling` no longer exists, and the requested shell utilities.
 
 ## Non-goals
 - Do not add Rust/Cargo, Go, or JDK; these were not requested and upstream Warren explicitly omits them.

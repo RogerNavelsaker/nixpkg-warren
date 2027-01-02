@@ -33,8 +33,6 @@
   mulchAliasPackage,
   canopyPackage,
   canopyAliasPackage,
-  saplingPackage,
-  saplingAliasPackage,
   plotPackage,
   plotAliasPackage,
   terrariumPackage,
@@ -77,8 +75,6 @@ let
     mulchAliasPackage
     canopyPackage
     canopyAliasPackage
-    saplingPackage
-    saplingAliasPackage
     plotPackage
     plotAliasPackage
     terrariumPackage
